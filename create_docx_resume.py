@@ -342,7 +342,7 @@ def create_resume_docx_5pages(output_path, img_dir):
     add_section_header("證照與技能", space_before=6)
 
     add_body_p("【專業資格認證】", indent=False, space_after=2, size_pt=9.5)
-    add_body_p("・陸上運輸相關證照：普通小型車駕照（中華民國交通部公路總局 4011510151103，2026/10 ～ 2065/12）", indent=False, space_after=2)
+    add_body_p("・陸上運輸相關證照：普通小型車駕照（中華民國交通部公路總局，2026/10 ～ 2065/12）", indent=False, space_after=2)
     add_body_p("・英語相關證照：TOEIC (多益測驗) 860 分（聽力 465 / 閱讀 395，2019）", indent=False, space_after=2)
     add_body_p("・其他語言證照：FLPT (德語檢定) 筆試 237分 (B2) / 口試 S2 (B1)（2019）", indent=False, space_after=2)
     add_body_p("・人力資源相關證照：全方位基礎人力資源管理師認證（社團法人中華人力資源管理協會）", indent=False, space_after=5)

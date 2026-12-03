@@ -629,7 +629,7 @@ def slide_06_skills(theme):
                 <ul class="text-[13px] {text_main} space-y-3">
                     <li class="p-2.5 rounded-lg {'bg-[#111622] border border-slate-800' if is_dark else 'bg-slate-50 border border-slate-200'}">
                         <strong class="{'text-white' if is_dark else 'text-slate-900'} block text-[14px]">普通小型車駕照</strong>
-                        <span class="text-xs {'text-slate-400' if is_dark else 'text-slate-500'}">中華民國交通部公路總局 4011510151103<br>（有效期限 2026/10 ～ 2065/12）</span>
+                        <span class="text-xs {'text-slate-400' if is_dark else 'text-slate-500'}">中華民國交通部公路總局<br>（有效期限 2026/10 ～ 2065/12）</span>
                     </li>
                     <li class="p-2.5 rounded-lg {'bg-[#111622] border border-slate-800' if is_dark else 'bg-slate-50 border border-slate-200'}">
                         <strong class="{'text-white' if is_dark else 'text-slate-900'} block text-[14px]">TOEIC 多益測驗 860 分</strong>
