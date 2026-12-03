@@ -74,7 +74,7 @@ def create_resume_docx_5pages(output_path, img_dir):
     set_run_font(run_target, size_pt=10.5, bold=True, color=RGBColor(225, 29, 72))
 
     # Info Table
-    info_table = doc.add_table(rows=3, cols=2)
+    info_table = doc.add_table(rows=2, cols=2)
     info_table.alignment = WD_TABLE_ALIGNMENT.CENTER
     info_table.autofit = False
     
@@ -85,7 +85,6 @@ def create_resume_docx_5pages(output_path, img_dir):
 
     info_data = [
         [("個人資料：", "女、30歲 ｜ 總年資：6~7年工作經歷"), ("就業狀態：", "待業中（錄取後一週可上班）")],
-        [("聯絡手機：", "0958-321-139"), ("電子信箱：", "ichbinalicewu35@gmail.com")],
         [("通訊地址：", "新北市土城區學士路"), ("最高學歷：", "私立輔仁大學 中文系 ＆ 德文系 雙學士")]
     ]
 

@@ -121,8 +121,6 @@ def get_footer(theme, page_num, total_pages=6):
     <div class="pt-4 border-t {border_color} flex items-center justify-between {text_color} text-sm font-medium">
         <div class="flex items-center gap-6">
             <span>吳思穎 Alice Wu ｜ 應徵 justfont 行政營運專員</span>
-            <span><i class="fas fa-phone mr-1"></i> 0958-321-139</span>
-            <span><i class="fas fa-envelope mr-1"></i> ichbinalicewu35@gmail.com</span>
         </div>
         <div class="flex items-center gap-4">
             <span>字體：justfont 粉圓體 ＆ 源泉圓體</span>
@@ -717,8 +715,7 @@ def slide_06_skills(theme):
             </div>
 
             <div class="p-3 rounded-lg text-xs {'bg-slate-900 text-slate-400' if is_dark else 'bg-slate-100 text-slate-600'} flex justify-between items-center">
-                <span><i class="fas fa-envelope text-rose-500 mr-1.5"></i> ichbinalicewu35@gmail.com</span>
-                <span>0958-321-139</span>
+                <span>吳思穎 Alice Wu ｜ 應徵 justfont 行政營運專員</span>
             </div>
         </div>
 
